@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="lab1" version="4">
+  <OBJECT>
+    <ID name="lab1" mc="Standard.Package" uid="87af0f59-7d77-402b-b1ba-ceb689cfd7ea"/>
+    <PID name="Lab1" mc="Standard.Project" uid="f5e71bf3-a54b-44a1-b587-a7b2426af84b"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[lab1]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Профессор" mc="Standard.Actor" uid="ef009106-23b6-4e7e-8630-8c6445cb065f"/>
+        <COMPID name="Пользователь" mc="Standard.Actor" uid="c0040b1f-02ed-4e5d-8e6e-5f2be6c390ad"/>
+        <COMPID name="Студент" mc="Standard.Actor" uid="3865a5bc-c667-4a81-832e-37b0ce77bb3d"/>
+        <COMPID name="Регистратор" mc="Standard.Actor" uid="35048619-16b6-4f40-b6c7-0ea5aa87969c"/>
+        <COMPID name="Поставить оценки" mc="Standard.UseCase" uid="b63d8ce2-29a8-4026-9625-7ac114c26483"/>
+        <COMPID name="Выбрать читаемые курсы" mc="Standard.UseCase" uid="59f9d55e-b6f2-4cba-b488-f6478287ad93"/>
+        <COMPID name="Войти в систему" mc="Standard.UseCase" uid="2bd6d1b2-a35e-4c14-a967-5eee275b7ce9"/>
+        <COMPID name="Посмотреть список студентов на курсе" mc="Standard.UseCase" uid="0cb475a4-23f0-444c-a994-f819deb6e01d"/>
+        <COMPID name="Зарегистрироваться нна курсы" mc="Standard.UseCase" uid="5fa85e27-23a2-492a-b5fa-06776edd110e"/>
+        <COMPID name="Посмотреть табель" mc="Standard.UseCase" uid="2df16ea8-72ce-4d1b-80ab-dd7b9b510c74"/>
+        <COMPID name="CRUD профессоры" mc="Standard.UseCase" uid="39fd2094-6611-4090-9468-96d9cf51b5c6"/>
+        <COMPID name="CRUD студенты" mc="Standard.UseCase" uid="f751c5b7-0ff8-4735-8ef8-73db993db953"/>
+        <COMPID name="Закрыть регистрацию" mc="Standard.UseCase" uid="35fa30df-f635-4b1d-9d74-6f64a719916e"/>
+        <COMPID name="Открыть регистрацию" mc="Standard.UseCase" uid="432edb75-df83-4f8b-855f-d34c23480580"/>
+        <COMPID name="рассчетная система" mc="Standard.Actor" uid="56dc2da7-07c0-41ea-9384-e43d8ff8e3a4"/>
+        <COMPID name="Каталог курсов" mc="Standard.Actor" uid="4397d901-6e02-4675-909a-e88a8a0e70a6"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="lab1 Use Case diagram" mc="Standard.UseCaseDiagram" uid="95f18095-8e14-4d81-a875-122ad2a9a1f1"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

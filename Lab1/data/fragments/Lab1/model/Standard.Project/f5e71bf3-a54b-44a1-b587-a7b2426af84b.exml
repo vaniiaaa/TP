@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Lab1" version="4">
+  <OBJECT>
+    <ID name="Lab1" mc="Standard.Project" uid="f5e71bf3-a54b-44a1-b587-a7b2426af84b"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[Lab1]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="lab1" mc="Standard.Package" uid="87af0f59-7d77-402b-b1ba-ceb689cfd7ea"/>
+        <COMPID name="Model" mc="Standard.Package" uid="3a3e748e-a193-40c9-a0dd-1083625a8854"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="Lab1" mc="Infrastructure.DiagramSet" uid="16960bd5-b51e-406b-9a23-72dbec960e44"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
