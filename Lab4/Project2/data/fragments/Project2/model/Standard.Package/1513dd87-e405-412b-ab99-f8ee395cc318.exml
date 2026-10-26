@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="View" version="4">
+  <OBJECT>
+    <ID name="View" mc="Standard.Package" uid="1513dd87-e405-412b-ab99-f8ee395cc318"/>
+    <PID name="Статическая модель" mc="Standard.Package" uid="6fb2a1ec-ba40-40d1-95f4-09b56c80403f"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[View]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="BookingForm" mc="Standard.Class" uid="12a707f0-4d70-41b3-b17c-e712c1bda887"/>
+        <COMPID name="AdminPanel" mc="Standard.Class" uid="1d7f5fd5-c3d1-4041-ac8c-470ebaae0a52"/>
+        <COMPID name="PaymentForm" mc="Standard.Class" uid="0348db54-40e5-43d4-84f6-6f389e88b160"/>
+        <COMPID name="MainForm" mc="Standard.Class" uid="053e5a70-c706-490a-8ccc-f621145ab369"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

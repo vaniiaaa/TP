@@ -1,0 +1,126 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="сформировать аналитический отчет" version="4">
+  <OBJECT>
+    <ID name="сформировать аналитический отчет" mc="Standard.UseCase" uid="73dd420c-d550-49d9-b65a-075935747caa"/>
+    <PID name="project2" mc="Standard.Package" uid="1550b482-4df0-44d3-9911-7df3196a808d"/>
+    <ATTRIBUTES>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[сформировать аналитический отчет]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="498e97b5-6037-4542-9d6c-3d367ccdf9ee"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Краткое описание: Данный вариант использования позволяет зарегистрированному клиенту или администратору оформить заказ на цифровую обработку готовых снимков (замена фона, ретушь, цветокоррекция, изменение прически/одежды) либо заказать сканирование физических фотографий с их последующей реставрацией и фотокоррекцией.
+Основной поток событий:
+1.	Пользователь (клиент или администратор) сообщает о желании оформить заказ на фотомонтаж или корректировку готового фото.
+2.	Система запрашивает тип исходного материала: «Цифровое фото» (для загрузки в систему) или «Физическое фото» (требуется сканирование в студии).
+3.	Пользователь выбирает тип материала и указывает необходимые виды обработки (замена фона, добавление элементов, цветокоррекция одежды, коррекция прически и т.д.).
+4.	Пользователь загружает файлы (в случае цифрового фото) или указывает адрес студии, куда будет предоставлен оригинал для сканирования.
+5.	Система проверяет корректность форматов загруженных файлов и доступность оборудования для сканирования на выбранном адресе.
+6.	Система автоматически рассчитывает стоимость услуги на основе выбранных опций обработки и необходимости сканирования.
+7.	Пользователь подтверждает параметры заказа, и система формирует предварительную заявку со статусом «ожидает обработки/оплаты».
+8.	Выполнение переходит к варианту использования «Оплатить услугу».
+]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="cbe215fb-0573-4017-b3cc-fc85518a89f1"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[...]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="constraint" mc="Infrastructure.NoteType" uid="00bc0b8c-0000-251b-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="c062446a-5855-4eff-8b1e-96f02609bbb1"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[...]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="non-functional constraint" mc="Infrastructure.NoteType" uid="00bc0c08-0000-242c-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="f403f071-49ec-42b5-a1b3-4789a11d8934"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Альтернативные потоки:
+·	4А. Неподдерживаемый формат файла (для цифрового фото):
+1.	Система обнаруживает, что загруженный пользователем файл имеет недопустимый формат или поврежден.
+2.	Система выдает сообщение об ошибке с указанием поддерживаемых форматов (например, JPEG, PNG, RAW) и предлагает загрузить файл повторно.
+3.	Выполнение возвращается на шаг 4 основного потока.
+·	5А. Выбранный филиал не выполняет сканирование:
+1.	Система обнаруживает, что на указанном адресе студии временно отсутствует или неисправно оборудование для сканирования.
+2.	Система сообщает пользователю о недоступности услуги сканирования по данному адресу и предлагает выбрать другое отделение сети.
+3.	Выполнение возвращается на шаг 4 основного потока.
+]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="exception" mc="Infrastructure.NoteType" uid="00bc0b8c-0000-2519-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="073d41a4-f568-4c78-b11c-8eaf8954ac90"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Предусловия:
+Перед началом выполнения данного варианта использования пользователь должен войти в систему и быть авторизован (как клиент или как администратор предприятия).
+]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="precondition" mc="Infrastructure.NoteType" uid="00bc0b8c-0000-2515-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="61f95059-da46-4980-a687-f26680adf8b4"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Если вариант использования выполнен успешно, в системе создается новый заказ на обработку изображений с зафиксированным перечнем опций, прикрепленными файлами (или отметкой о сканировании) и итоговой стоимостью. В противном случае (при отмене пользователем или критических ошибках) данные в систему не сохраняются.
+]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="postcondition" mc="Infrastructure.NoteType" uid="00bc0b8c-0000-2517-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

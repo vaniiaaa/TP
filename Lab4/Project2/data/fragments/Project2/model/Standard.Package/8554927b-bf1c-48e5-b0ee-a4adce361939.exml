@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Entity" version="4">
+  <OBJECT>
+    <ID name="Entity" mc="Standard.Package" uid="8554927b-bf1c-48e5-b0ee-a4adce361939"/>
+    <PID name="Статическая модель" mc="Standard.Package" uid="6fb2a1ec-ba40-40d1-95f4-09b56c80403f"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Entity]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="User" mc="Standard.Class" uid="e45e12f3-2cef-4caf-a305-69cca4ed9ef5"/>
+        <COMPID name="Client" mc="Standard.Class" uid="76acb549-0e4b-4c54-9d4b-291a48afd93e"/>
+        <COMPID name="Manager" mc="Standard.Class" uid="c8e64fe4-74db-440f-97e5-c16e2a2df5be"/>
+        <COMPID name="Administrator" mc="Standard.Class" uid="cdb1bd09-ba66-4dd6-a9b3-e0fbda0298ba"/>
+        <COMPID name="Photographer" mc="Standard.Class" uid="882ead78-aa9a-4ddf-83af-21922214bce2"/>
+        <COMPID name="Booking" mc="Standard.Class" uid="0d7127bf-a205-4fed-9ece-e66e9264fd00"/>
+        <COMPID name="Payment" mc="Standard.Class" uid="d0965bfa-4d01-44f4-96cc-8acd0f5ea93d"/>
+        <COMPID name="Studio" mc="Standard.Class" uid="e7971e17-c1b5-4131-9997-65cdfe9a6292"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

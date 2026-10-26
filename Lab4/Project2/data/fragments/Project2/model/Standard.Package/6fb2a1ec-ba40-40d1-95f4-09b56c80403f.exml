@@ -1,0 +1,441 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Статическая модель" version="4">
+  <OBJECT>
+    <ID name="Статическая модель" mc="Standard.Package" uid="6fb2a1ec-ba40-40d1-95f4-09b56c80403f"/>
+    <PID name="Project2" mc="Standard.Project" uid="e97a0971-645d-4de3-86c2-40e834a931e0"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Статическая модель]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Declared">
+        <OBJECT>
+          <ID name="Client" mc="Standard.Instance" uid="317c17bf-76d6-481e-b4e3-8c2a007cb047"/>
+          <ATTRIBUTES>
+            <ATT name="IsConstant">false</ATT>
+            <ATT name="MultiplicityMin"><![CDATA[1]]></ATT>
+            <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+            <ATT name="Value"></ATT>
+            <ATT name="Name"><![CDATA[Client]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="OwnedEnd">
+              <OBJECT>
+                <ID name="booking" mc="Standard.LinkEnd" uid="fada7002-7185-47b5-9672-b3d1a20cb262"/>
+                <ATTRIBUTES>
+                  <ATT name="IsOrdered">false</ATT>
+                  <ATT name="IsUnique">false</ATT>
+                  <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+                  <ATT name="MultiplicityMin"><![CDATA[0]]></ATT>
+                  <ATT name="Name"><![CDATA[booking]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES>
+                  <COMP relation="Link">
+                    <OBJECT>
+                      <ID name="" mc="Standard.Link" uid="6cc79124-fc34-4eeb-bcfc-84bb743ce213"/>
+                      <ATTRIBUTES>
+                        <ATT name="Name"></ATT>
+                        <ATT name="status">1970354901745664</ATT>
+                      </ATTRIBUTES>
+                      <DEPENDENCIES></DEPENDENCIES>
+                    </OBJECT>
+                  </COMP>
+                  <LINK relation="Target">
+                    <REFOBJ>
+                      <ID name="Booking" mc="Standard.Instance" uid="5274198b-b60f-4ea6-835a-921dce9d9465"/>
+                    </REFOBJ>
+                  </LINK>
+                  <COMP relation="Opposite">
+                    <OBJECT>
+                      <ID name="" mc="Standard.LinkEnd" uid="b4d8980d-a333-446b-9c40-f17633bedc35"/>
+                      <ATTRIBUTES>
+                        <ATT name="IsOrdered">false</ATT>
+                        <ATT name="IsUnique">false</ATT>
+                        <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+                        <ATT name="MultiplicityMin"><![CDATA[0]]></ATT>
+                        <ATT name="Name"></ATT>
+                        <ATT name="status">1970354901745664</ATT>
+                      </ATTRIBUTES>
+                      <DEPENDENCIES>
+                        <COMP relation="Link">
+                          <COMPID name="" mc="Standard.Link" uid="6cc79124-fc34-4eeb-bcfc-84bb743ce213"/>
+                        </COMP>
+                        <COMP relation="Opposite">
+                          <COMPID name="booking" mc="Standard.LinkEnd" uid="fada7002-7185-47b5-9672-b3d1a20cb262"/>
+                        </COMP>
+                      </DEPENDENCIES>
+                    </OBJECT>
+                  </COMP>
+                </DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+            <COMP relation="Slot">
+              <OBJECT>
+                <ID name="Id" mc="Standard.AttributeLink" uid="e32c26bd-f2bf-4c29-9d3e-c9dd9d548966"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[1]]></ATT>
+                  <ATT name="Name"><![CDATA[Id]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="fio" mc="Standard.AttributeLink" uid="2f097571-e23c-4786-a7fa-a8f35bf236a9"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[Иванов Петр Сергеевич]]></ATT>
+                  <ATT name="Name"><![CDATA[fio]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="phone" mc="Standard.AttributeLink" uid="a15794bc-c343-4ff8-8204-dcb3fd9de630"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[+375443853937]]></ATT>
+                  <ATT name="Name"><![CDATA[phone]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="Booking" mc="Standard.Instance" uid="5274198b-b60f-4ea6-835a-921dce9d9465"/>
+          <ATTRIBUTES>
+            <ATT name="IsConstant">false</ATT>
+            <ATT name="MultiplicityMin"><![CDATA[1]]></ATT>
+            <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+            <ATT name="Value"></ATT>
+            <ATT name="Name"><![CDATA[Booking]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="OwnedEnd">
+              <OBJECT>
+                <ID name="studio" mc="Standard.LinkEnd" uid="2234e668-0667-49ed-83c8-b8627beca085"/>
+                <ATTRIBUTES>
+                  <ATT name="IsOrdered">false</ATT>
+                  <ATT name="IsUnique">false</ATT>
+                  <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+                  <ATT name="MultiplicityMin"><![CDATA[0]]></ATT>
+                  <ATT name="Name"><![CDATA[studio]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES>
+                  <COMP relation="Link">
+                    <OBJECT>
+                      <ID name="" mc="Standard.Link" uid="2497ab82-3d61-4ba2-b109-ebcf51857881"/>
+                      <ATTRIBUTES>
+                        <ATT name="Name"></ATT>
+                        <ATT name="status">1970354901745664</ATT>
+                      </ATTRIBUTES>
+                      <DEPENDENCIES></DEPENDENCIES>
+                    </OBJECT>
+                  </COMP>
+                  <LINK relation="Target">
+                    <REFOBJ>
+                      <ID name="Studio" mc="Standard.Instance" uid="fda9a85c-ce83-4393-bfba-ddcbd0bacf49"/>
+                    </REFOBJ>
+                  </LINK>
+                  <COMP relation="Opposite">
+                    <OBJECT>
+                      <ID name="" mc="Standard.LinkEnd" uid="cb024cb7-e838-4f8d-a46e-0fc6ada63a5a"/>
+                      <ATTRIBUTES>
+                        <ATT name="IsOrdered">false</ATT>
+                        <ATT name="IsUnique">false</ATT>
+                        <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+                        <ATT name="MultiplicityMin"><![CDATA[0]]></ATT>
+                        <ATT name="Name"></ATT>
+                        <ATT name="status">1970354901745664</ATT>
+                      </ATTRIBUTES>
+                      <DEPENDENCIES>
+                        <COMP relation="Link">
+                          <COMPID name="" mc="Standard.Link" uid="2497ab82-3d61-4ba2-b109-ebcf51857881"/>
+                        </COMP>
+                        <COMP relation="Opposite">
+                          <COMPID name="studio" mc="Standard.LinkEnd" uid="2234e668-0667-49ed-83c8-b8627beca085"/>
+                        </COMP>
+                      </DEPENDENCIES>
+                    </OBJECT>
+                  </COMP>
+                </DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="photographer" mc="Standard.LinkEnd" uid="680867d5-880f-4de6-b4fc-99b3adc64fda"/>
+                <ATTRIBUTES>
+                  <ATT name="IsOrdered">false</ATT>
+                  <ATT name="IsUnique">false</ATT>
+                  <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+                  <ATT name="MultiplicityMin"><![CDATA[0]]></ATT>
+                  <ATT name="Name"><![CDATA[photographer]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES>
+                  <COMP relation="Link">
+                    <OBJECT>
+                      <ID name="" mc="Standard.Link" uid="823907ce-8391-41a7-ab95-6a5052fccb4d"/>
+                      <ATTRIBUTES>
+                        <ATT name="Name"></ATT>
+                        <ATT name="status">1970354901745664</ATT>
+                      </ATTRIBUTES>
+                      <DEPENDENCIES></DEPENDENCIES>
+                    </OBJECT>
+                  </COMP>
+                  <LINK relation="Target">
+                    <REFOBJ>
+                      <ID name="Photographer" mc="Standard.Instance" uid="21d48e81-86c1-4929-b9a1-a45810941327"/>
+                    </REFOBJ>
+                  </LINK>
+                  <COMP relation="Opposite">
+                    <OBJECT>
+                      <ID name="" mc="Standard.LinkEnd" uid="5c87288c-2892-480a-a114-67ddc0daf0e5"/>
+                      <ATTRIBUTES>
+                        <ATT name="IsOrdered">false</ATT>
+                        <ATT name="IsUnique">false</ATT>
+                        <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+                        <ATT name="MultiplicityMin"><![CDATA[0]]></ATT>
+                        <ATT name="Name"></ATT>
+                        <ATT name="status">1970354901745664</ATT>
+                      </ATTRIBUTES>
+                      <DEPENDENCIES>
+                        <COMP relation="Link">
+                          <COMPID name="" mc="Standard.Link" uid="823907ce-8391-41a7-ab95-6a5052fccb4d"/>
+                        </COMP>
+                        <COMP relation="Opposite">
+                          <COMPID name="photographer" mc="Standard.LinkEnd" uid="680867d5-880f-4de6-b4fc-99b3adc64fda"/>
+                        </COMP>
+                      </DEPENDENCIES>
+                    </OBJECT>
+                  </COMP>
+                </DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="payment" mc="Standard.LinkEnd" uid="8777a5a4-444a-4ca0-a172-35a8694651f3"/>
+                <ATTRIBUTES>
+                  <ATT name="IsOrdered">false</ATT>
+                  <ATT name="IsUnique">false</ATT>
+                  <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+                  <ATT name="MultiplicityMin"><![CDATA[0]]></ATT>
+                  <ATT name="Name"><![CDATA[payment]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES>
+                  <COMP relation="Link">
+                    <OBJECT>
+                      <ID name="" mc="Standard.Link" uid="e38ed62b-e78b-4114-924a-7fbac953b115"/>
+                      <ATTRIBUTES>
+                        <ATT name="Name"></ATT>
+                        <ATT name="status">1970354901745664</ATT>
+                      </ATTRIBUTES>
+                      <DEPENDENCIES></DEPENDENCIES>
+                    </OBJECT>
+                  </COMP>
+                  <LINK relation="Target">
+                    <REFOBJ>
+                      <ID name="Payment" mc="Standard.Instance" uid="f8086b8e-b7ab-49be-9419-6494cd0617de"/>
+                    </REFOBJ>
+                  </LINK>
+                  <COMP relation="Opposite">
+                    <OBJECT>
+                      <ID name="" mc="Standard.LinkEnd" uid="4bb136ef-e83a-4029-ade2-afad731fccb5"/>
+                      <ATTRIBUTES>
+                        <ATT name="IsOrdered">false</ATT>
+                        <ATT name="IsUnique">false</ATT>
+                        <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+                        <ATT name="MultiplicityMin"><![CDATA[0]]></ATT>
+                        <ATT name="Name"></ATT>
+                        <ATT name="status">1970354901745664</ATT>
+                      </ATTRIBUTES>
+                      <DEPENDENCIES>
+                        <COMP relation="Link">
+                          <COMPID name="" mc="Standard.Link" uid="e38ed62b-e78b-4114-924a-7fbac953b115"/>
+                        </COMP>
+                        <COMP relation="Opposite">
+                          <COMPID name="payment" mc="Standard.LinkEnd" uid="8777a5a4-444a-4ca0-a172-35a8694651f3"/>
+                        </COMP>
+                      </DEPENDENCIES>
+                    </OBJECT>
+                  </COMP>
+                </DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+            <COMP relation="Slot">
+              <OBJECT>
+                <ID name="id" mc="Standard.AttributeLink" uid="0c80a316-3da5-4b44-8fa1-22fbf2f19e37"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[100]]></ATT>
+                  <ATT name="Name"><![CDATA[id]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="status" mc="Standard.AttributeLink" uid="aa3d1485-a034-4ac3-a5cf-3917895cf3cf"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[ожидает оплаты]]></ATT>
+                  <ATT name="Name"><![CDATA[status]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="dateTime" mc="Standard.AttributeLink" uid="ed0a011e-9b10-4ba9-b0f8-024f4e51c2dd"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[26.10.2026 18:40]]></ATT>
+                  <ATT name="Name"><![CDATA[dateTime]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="Studio" mc="Standard.Instance" uid="fda9a85c-ce83-4393-bfba-ddcbd0bacf49"/>
+          <ATTRIBUTES>
+            <ATT name="IsConstant">false</ATT>
+            <ATT name="MultiplicityMin"><![CDATA[1]]></ATT>
+            <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+            <ATT name="Value"></ATT>
+            <ATT name="Name"><![CDATA[Studio]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Slot">
+              <OBJECT>
+                <ID name="id" mc="Standard.AttributeLink" uid="777d6eeb-b1e1-4a66-9c58-3353eabf8623"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[10]]></ATT>
+                  <ATT name="Name"><![CDATA[id]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="location" mc="Standard.AttributeLink" uid="a539093c-b7e4-4fdb-9f0a-954408c03ea4"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[улица]]></ATT>
+                  <ATT name="Name"><![CDATA[location]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="address" mc="Standard.AttributeLink" uid="5d3215fb-0edf-41ce-96ae-1577dfdac821"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[Минск, лесопарк Медвежино]]></ATT>
+                  <ATT name="Name"><![CDATA[address]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="Photographer" mc="Standard.Instance" uid="21d48e81-86c1-4929-b9a1-a45810941327"/>
+          <ATTRIBUTES>
+            <ATT name="IsConstant">false</ATT>
+            <ATT name="MultiplicityMin"><![CDATA[1]]></ATT>
+            <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+            <ATT name="Value"></ATT>
+            <ATT name="Name"><![CDATA[Photographer]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Slot">
+              <OBJECT>
+                <ID name="id" mc="Standard.AttributeLink" uid="9199ba63-0937-438c-8244-8663d58a029d"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[1000]]></ATT>
+                  <ATT name="Name"><![CDATA[id]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="fio" mc="Standard.AttributeLink" uid="326a57b3-196e-4024-b410-c10bd35bb170"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[Бабкин Семен Семенович]]></ATT>
+                  <ATT name="Name"><![CDATA[fio]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="specialisacion" mc="Standard.AttributeLink" uid="da2b3350-4d4e-4b20-aa69-c4b40674d604"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[любые фото]]></ATT>
+                  <ATT name="Name"><![CDATA[specialisacion]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="Payment" mc="Standard.Instance" uid="f8086b8e-b7ab-49be-9419-6494cd0617de"/>
+          <ATTRIBUTES>
+            <ATT name="IsConstant">false</ATT>
+            <ATT name="MultiplicityMin"><![CDATA[1]]></ATT>
+            <ATT name="MultiplicityMax"><![CDATA[1]]></ATT>
+            <ATT name="Value"></ATT>
+            <ATT name="Name"><![CDATA[Payment]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Slot">
+              <OBJECT>
+                <ID name="id" mc="Standard.AttributeLink" uid="396c9329-2f53-4efb-846a-65bea9b0aa40"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[10000]]></ATT>
+                  <ATT name="Name"><![CDATA[id]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="amount" mc="Standard.AttributeLink" uid="394464a5-d160-460e-be25-14b32190b1dd"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[120.0]]></ATT>
+                  <ATT name="Name"><![CDATA[amount]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="status" mc="Standard.AttributeLink" uid="a45caa55-d7f4-47e2-94ec-e79cf431a4b8"/>
+                <ATTRIBUTES>
+                  <ATT name="Value"><![CDATA[в обработке]]></ATT>
+                  <ATT name="Name"><![CDATA[status]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="OwnedElement">
+        <COMPID name="View" mc="Standard.Package" uid="1513dd87-e405-412b-ab99-f8ee395cc318"/>
+        <COMPID name="Controller" mc="Standard.Package" uid="8ed26703-e9f3-4f25-95d9-be4062fb9a9a"/>
+        <COMPID name="Entity" mc="Standard.Package" uid="8554927b-bf1c-48e5-b0ee-a4adce361939"/>
+        <COMPID name="IPaymentService" mc="Standard.Class" uid="111a3af8-d5ff-46c4-a9c1-35cb13f42c02"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="Диаграмма классов" mc="Standard.ClassDiagram" uid="67380858-9e6c-4a62-a9eb-76b18b63febb"/>
+        <COMPID name="Общая диаграмма классов" mc="Standard.ClassDiagram" uid="ea43ab15-41de-49d7-9cfa-78355f4e3756"/>
+        <COMPID name="диаграмма объектов" mc="Standard.ObjectDiagram" uid="851d376b-59e8-42c4-badf-d4cd002e20f8"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

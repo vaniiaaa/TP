@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Controller" version="4">
+  <OBJECT>
+    <ID name="Controller" mc="Standard.Package" uid="8ed26703-e9f3-4f25-95d9-be4062fb9a9a"/>
+    <PID name="Статическая модель" mc="Standard.Package" uid="6fb2a1ec-ba40-40d1-95f4-09b56c80403f"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Controller]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="BookingController" mc="Standard.Class" uid="9d9f9a16-7136-4365-9c63-d731f47e01e2"/>
+        <COMPID name="PaymentController" mc="Standard.Class" uid="33d08631-e97c-460e-8d84-750b542c85e6"/>
+        <COMPID name="ReportController" mc="Standard.Class" uid="feb1ee4b-f6d0-47a6-9a00-d4ceebd5a527"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

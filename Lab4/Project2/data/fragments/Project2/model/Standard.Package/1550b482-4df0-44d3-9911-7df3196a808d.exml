@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="project2" version="4">
+  <OBJECT>
+    <ID name="project2" mc="Standard.Package" uid="1550b482-4df0-44d3-9911-7df3196a808d"/>
+    <PID name="Project2" mc="Standard.Project" uid="e97a0971-645d-4de3-86c2-40e834a931e0"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[project2]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Пользователь" mc="Standard.Actor" uid="7cc5ea6d-5486-4cc5-a1f2-1e201fea8d7c"/>
+        <COMPID name="клиент" mc="Standard.Actor" uid="e4327499-6901-4729-99a6-90eb3a16b570"/>
+        <COMPID name="администратор" mc="Standard.Actor" uid="24a860d9-6e8c-428c-9e3a-557fff58cdeb"/>
+        <COMPID name="руководитель" mc="Standard.Actor" uid="7936f201-bf40-4ebf-a38f-bc6885dd7e33"/>
+        <COMPID name="платежная система" mc="Standard.Actor" uid="125c2796-6d74-487b-b119-ad508d6e9a5a"/>
+        <COMPID name="войти в систему" mc="Standard.UseCase" uid="5836311c-dbd3-45de-87ab-59763c7fb113"/>
+        <COMPID name="зарегистрироваться" mc="Standard.UseCase" uid="d59589cc-b182-4cf9-87e7-66c5a229f450"/>
+        <COMPID name="забронировать фотосессию" mc="Standard.UseCase" uid="bec3c03e-a76b-42ca-8fb9-a42904154b6a"/>
+        <COMPID name="выбрать опции и аксессуары" mc="Standard.UseCase" uid="4283eb11-67a9-452c-ba61-290c5b87384e"/>
+        <COMPID name="заказать фотомонтаж" mc="Standard.UseCase" uid="035f1199-b854-4084-bc8f-ac87264e9d97"/>
+        <COMPID name="оплатить услугу" mc="Standard.UseCase" uid="393ea880-4429-4faa-b78c-f7e571f34fa3"/>
+        <COMPID name="отменить бронь и оплату" mc="Standard.UseCase" uid="c73017f8-dd05-41bd-9bf7-65d25601b9e4"/>
+        <COMPID name="принять заказ по телефону" mc="Standard.UseCase" uid="a1a35ee9-0aae-49e8-81c4-0916f570e02e"/>
+        <COMPID name="сформировать аналитический отчет" mc="Standard.UseCase" uid="73dd420c-d550-49d9-b65a-075935747caa"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="project2 Use Case diagram" mc="Standard.UseCaseDiagram" uid="9bbc8497-0aca-4b78-86cc-b826cbeab237"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

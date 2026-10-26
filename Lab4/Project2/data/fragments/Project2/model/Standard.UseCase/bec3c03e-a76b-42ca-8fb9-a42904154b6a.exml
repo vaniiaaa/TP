@@ -1,0 +1,164 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="забронировать фотосессию" version="4">
+  <OBJECT>
+    <ID name="забронировать фотосессию" mc="Standard.UseCase" uid="bec3c03e-a76b-42ca-8fb9-a42904154b6a"/>
+    <PID name="project2" mc="Standard.Package" uid="1550b482-4df0-44d3-9911-7df3196a808d"/>
+    <ATTRIBUTES>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[забронировать фотосессию]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Used">
+        <OBJECT>
+          <ID name="UseCaseDependency" mc="Standard.UseCaseDependency" uid="d9f18e4c-7fc8-4505-b383-529d7a15cf6c"/>
+          <ATTRIBUTES>
+            <ATT name="Name"><![CDATA[UseCaseDependency]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Target">
+              <ID name="выбрать опции и аксессуары" mc="Standard.UseCase" uid="4283eb11-67a9-452c-ba61-290c5b87384e"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="include" mc="Infrastructure.Stereotype" uid="00000000-0000-9c49-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="UseCaseDependency" mc="Standard.UseCaseDependency" uid="04cb3284-b54f-4df8-98cb-2aacbb65cf56"/>
+          <ATTRIBUTES>
+            <ATT name="Name"><![CDATA[UseCaseDependency]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Target">
+              <ID name="заказать фотомонтаж" mc="Standard.UseCase" uid="035f1199-b854-4084-bc8f-ac87264e9d97"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="include" mc="Infrastructure.Stereotype" uid="00000000-0000-9c49-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="Activity" mc="Standard.Activity" uid="9b43a446-1b46-4461-9d1a-89b3958fdc31"/>
+      </COMP>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="e67937cb-fd0b-4729-8e0f-1e36b3c49e01"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[...Данный вариант использования позволяет зарегистрированному клиенту выбрать тип
+услуги, фотографа, студию, время съемки, параметры (количество человек, вид и тип
+фотосессии), а также заказать дополнительные аксессуары, костюмы или фотомонтаж.
+
+Основной поток событий:
+1. Клиент сообщает о желании забронировать фотосессию.
+2. Система запрашивает параметры съемки (вид фотосессии, тип — в помещении/на улице,
+количество человек, желаемое время и дату).
+3. Клиент вводит параметры и указывает желаемое время.
+4. Система проверяет, что выбранное время наступает не ранее чем через 1 час от текущего
+момента, и проверяет доступность залов и фотографов.
+5. Система выводит список доступных фотостудий (залов) и фотографов на указанное время.
+6. Клиент выбирает студию, фотографа и при необходимости отмечает нужные аксессуары,
+костюмы или услуги фотомонтажа.
+7. Система рассчитывает общую стоимость заказа и создает предварительную бронь.
+8. Выполнение переходит к варианту использования «Оплатить услугу».]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="52f23050-0ce4-4fe9-84f4-73213ae51cfc"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[...]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="constraint" mc="Infrastructure.NoteType" uid="00bc0b8c-0000-251b-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="d404d547-7315-4af1-b3f7-3401a0fff3ee"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[...]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="non-functional constraint" mc="Infrastructure.NoteType" uid="00bc0c08-0000-242c-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="44eba3e5-c91e-486a-98b9-3c3271e4cd4d"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[...Альтернативные потоки:
+
+4А. Некорректное время бронирования:
+1. Система обнаруживает, что выбранное время находится ближе, чем через 1 час от текущего времени.
+2. Система сообщает об ошибке и предлагает клиенту выбрать другое время.
+3. Выполнение возвращается на шаг 2 основного потока.
+
+5А. Нет свободных мест или фотографов:
+1. Система обнаруживает, что на выбранное время нет свободных залов или фотографов.
+2. Система выдает сообщение об отсутствии свободных окон и предлагает изменить параметры или время.
+3. Выполнение возвращается на шаг 2 основного потока.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="exception" mc="Infrastructure.NoteType" uid="00bc0b8c-0000-2519-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="54674644-140b-42ea-ad91-452fa1a88e85"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[...Перед началом выполнения данного варианта использования клиент должен войти в систему и быть зарегистрированным.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="precondition" mc="Infrastructure.NoteType" uid="00bc0b8c-0000-2515-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="5bffa2d5-5f9d-40e3-897b-60684bdbed6c"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[...Если вариант использования выполнен успешно, система создает новую бронь в статусе «ожидает оплаты» с зафиксированными параметрами и стоимостью. В противном случае (при ошибках времени или отсутствии мест) изменения в систему не вносятся, бронь не создается.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="postcondition" mc="Infrastructure.NoteType" uid="00bc0b8c-0000-2517-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
