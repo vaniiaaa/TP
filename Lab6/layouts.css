@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #222;
+    background-color: #f4f4f6;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+}
+
+header a {
+    color: #fff;
+}
+
+#user-status {
+    font-size: 14px;
+    background: #444;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+section {
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+section h2 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+label {
+    display: block;
+    margin: 6px 0;
+}
+
+input, select {
+    margin-left: 4px;
+    padding: 3px 6px;
+}
+
+button {
+    margin-top: 6px;
+    margin-right: 4px;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+
+#booking-list {
+    list-style: none;
+    padding: 0;
+}
+
+.booking-item,
+.analytics-box {
+    border: 30px ridge #8b5a2b;
+    background: #fffdf9;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.booking-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.booking-item img {
+    border: 30px groove #d4af37; 
+    background: #fff;
+    padding: 4px;
+    width: 160px;
+    height: 120px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.booking-details {
+    flex-grow: 1;
+    line-height: 1.5;
+}
+
+.booking-actions {
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    font-size: 12px;
+    border-radius: 4px;
+    background: #e0e0e0;
+    margin-left: 6px;
+}
+
+.badge-paid {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-canceled {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+footer {
+    color: #666;
+    font-size: 14px;
+}
+
+section {
+    display: none;
+}
+
+#home {
+    display: block;
+}
+
+main:has(section:target:not(#home)) #home {
+    display: none;
+}
+
+section:target {
+    display: block;
+}
