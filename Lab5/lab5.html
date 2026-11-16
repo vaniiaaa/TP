@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фотостудия</title>
+    <link rel="stylesheet" href="lab5.css">
+</head>
+<body>
+
+<header>
+    <h1>АИС «Фотостудия»</h1>
+    <nav>
+        <a href="#home">Главная</a> |
+        <a href="#login">Вход</a> |
+        <a href="#add">Добавить бронь</a> |
+        <a href="#search">Поиск</a> |
+        <a href="#admin">Админ</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="home">
+        <h2>Главная страница</h2>
+        <p>Тут будет основное содержимое.</p>
+        <p>
+            <a href="#add">Забронировать фотосессию</a> ·
+            <a href="#search">Найти бронь</a> ·
+            <a href="#login">Войти</a>
+        </p>
+        <p><small>Ссылки: "Забронировать" ведёт на форму добавления, "Найти бронь" — на поиск, "Войти" — на форму входа.</small></p>
+    </section>
+
+    <section id="login">
+        <h2>Вход в систему</h2>
+        <form>
+            <label>Телефон: <input type="tel" name="phone" placeholder="+375..."></label>
+            <label>Пароль: <input type="password" name="pass"></label>
+            <label>Роль:
+                <select name="role">
+                    <option>Клиент</option>
+                    <option>Администратор</option>
+                    <option>Руководитель</option>
+                </select>
+            </label>
+            <button type="submit">Войти</button>
+            <a href="#home">Отмена</a>
+        </form>
+        <p><small>При ошибке входа — <a href="#error">форма ошибки</a>.</small></p>
+    </section>
+
+    <section id="add">
+        <h2>Добавить бронь</h2>
+        <form>
+            <label>Тип услуги:
+                <select>
+                    <option>Фотосессия</option>
+                    <option>Сканирование</option>
+                    <option>Печать</option>
+                    <option>Фотомонтаж</option>
+                </select>
+            </label>
+            <label>Фотостудия:
+                <select>
+                    <option>Studio №1, Минск</option>
+                    <option>Studio №2, Минск</option>
+                </select>
+            </label>
+            <label>Фотограф:
+                <select>
+                    <option>Бабич С.С.</option>
+                    <option>Иванов И.И.</option>
+                </select>
+            </label>
+            <label>Дата: <input type="date"></label>
+            <label>Время: <input type="time"></label>
+            <label>Кол-во человек: <input type="number" min="1" value="1"></label>
+            <label>Вид фотосессии:
+                <select>
+                    <option>На паспорт</option>
+                    <option>Художественная</option>
+                    <option>Групповая</option>
+                    <option>Свадебная</option>
+                </select>
+            </label>
+            <label>Тип фотосессии:
+                <select>
+                    <option>В помещении</option>
+                    <option>На улице</option>
+                </select>
+            </label>
+            <label>Аксессуары: <input type="text" placeholder="букет, шляпа..."></label>
+            <label>Костюм:
+                <select>
+                    <option>Без костюма</option>
+                    <option>Классический</option>
+                    <option>Свадебный</option>
+                </select>
+            </label>
+            <label>Фотомонтаж:
+                <select>
+                    <option>Не нужен</option>
+                    <option>Замена фона</option>
+                    <option>Коррекция причёски</option>
+                </select>
+            </label>
+            <button type="submit">Добавить</button>
+            <button type="reset">Очистить</button>
+        </form>
+        <p><small>Кнопка "Добавить" кладёт бронь в список. Если время меньше 1 часа — <a href="#error">форма ошибки</a>.</small></p>
+    </section>
+
+    <section id="edit">
+        <h2>Редактировать бронь №100</h2>
+        <form>
+            <label>Клиент: <input type="text" value="Иванов Пётр" readonly></label>
+            <label>Дата: <input type="date" value="2026-10-26"></label>
+            <label>Время: <input type="time" value="18:40"></label>
+            <label>Статус:
+                <select>
+                    <option>Ожидает оплаты</option>
+                    <option>Оплачено</option>
+                    <option>Отменено</option>
+                </select>
+            </label>
+            <button type="submit">Сохранить</button>
+            <a href="#search">Отмена</a> ·
+            <a href="#delete">Удалить</a>
+        </form>
+    </section>
+
+    <section id="delete">
+        <h2>Удалить бронь №100?</h2>
+        <p>Точно удалить бронь от 26.10.2026 18:40?</p>
+        <button type="button">Да, удалить</button>
+        <a href="#search">Нет, назад</a>
+    </section>
+
+    <section id="search">
+        <h2>Поиск броней</h2>
+        <form>
+            <label>Поиск: <input type="search" placeholder="ФИО или телефон"></label>
+            <label>Статус:
+                <select>
+                    <option>Все</option>
+                    <option>Ожидает оплаты</option>
+                    <option>Оплачено</option>
+                    <option>Отменено</option>
+                </select>
+            </label>
+            <label>Сортировка:
+                <select>
+                    <option>По дате (новые)</option>
+                    <option>По дате (старые)</option>
+                    <option>По сумме</option>
+                </select>
+            </label>
+            <button type="submit">Найти</button>
+            <button type="reset">Сбросить</button>
+        </form>
+
+        <h3>Список броней</h3>
+        <ul>
+            <li>
+                Бронь №100 — Иванов Пётр — 26.10.2026 18:40 — 120 BYN — Ожидает оплаты
+                (<a href="#edit">изменить</a> / <a href="#delete">удалить</a>)
+            </li>
+            <li>
+                Бронь №101 — Петрова Анна — 27.10.2026 12:00 — 200 BYN — Оплачено
+                (<a href="#edit">изменить</a> / <a href="#delete">удалить</a>)
+            </li>
+        </ul>
+
+        <p>
+            Страницы:
+            <a href="#search">1</a> |
+            <a href="#search">2</a> |
+            <a href="#search">Далее</a>
+        </p>
+        <p><small>Кнопка "Найти" фильтрует список. Кнопки внизу — для перелистывания страниц.</small></p>
+    </section>
+
+    <section id="admin">
+        <h2>Администратор: пользователи</h2>
+        <form>
+            <label>ФИО: <input type="text" placeholder="Иванов Иван"></label>
+            <label>Телефон: <input type="tel" placeholder="+375..."></label>
+            <label>Роль:
+                <select>
+                    <option>Клиент</option>
+                    <option>Администратор</option>
+                    <option>Руководитель</option>
+                </select>
+            </label>
+            <button type="submit">Сохранить</button>
+            <button type="reset">Очистить</button>
+        </form>
+
+        <h3>Список пользователей</h3>
+        <ul>
+            <li>Иванов Пётр — клиент — <a href="#admin">изменить</a> / <a href="#admin">удалить</a></li>
+            <li>Петрова Анна — клиент — <a href="#admin">изменить</a> / <a href="#admin">удалить</a></li>
+            <li>Семенченко А.В. — администратор — <a href="#admin">изменить</a> / <a href="#admin">удалить</a></li>
+        </ul>
+        <p><small>Администратор также может принять заказ по телефону и отметить его в системе (через форму "Добавить бронь").</small></p>
+    </section>
+
+    <section id="error">
+        <h2>Ошибка</h2>
+        <p><b>Не удалось выполнить операцию.</b></p>
+        <p>Например: время меньше, чем через 1 час; нет свободных залов/фотографов; платёж не прошёл.</p>
+        <p>
+            <a href="#add">Выбрать другое время</a> ·
+            <a href="#search">К списку броней</a> ·
+            <a href="#home">На главную</a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <hr>
+    <p>Лабораторная работа №5. АИС «Фотостудия». HTML + CSS.</p>
+    <p>Минск, 2026 · <a href="#home">На главную</a></p>
+</footer>
+
+</body>
+</html>
