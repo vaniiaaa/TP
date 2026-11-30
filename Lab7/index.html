@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>АИС «Фотостудия»</title>
+    <link rel="stylesheet" href="layouts.css">
+</head>
+<body>
+
+<header>
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h1>АИС «Фотостудия»</h1>
+        <div>
+            <span id="user-status">Гость</span>
+            <button type="button" id="logout-btn">Выйти</button>
+        </div>
+    </div>
+    <nav id="main-nav">
+        <a href="#home">Главная</a> |
+        <a href="#login" class="guest-only">Вход</a>
+        <span class="guest-only">|</span>
+        <a href="#add" class="auth-only">Добавить бронь</a>
+        <span class="auth-only">|</span>
+        <a href="#search">Поиск и список броней</a>
+        <span class="auth-only">|</span>
+        <a href="#reports" class="auth-only">Отчеты руководителя</a>
+        <span class="auth-only">|</span>
+        <a href="#admin" class="auth-only">Админ</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="home">
+        <h2>Главная страница</h2>
+        <p>Система автоматизации услуг фотографирования, сканирования, печати и фотокоррекции.</p>
+        <p>
+            <a href="#add" class="auth-only">Забронировать фотосессию</a>
+            <span class="auth-only">·</span>
+            <a href="#search">Найти бронь</a> ·
+            <a href="#login" class="guest-only">Войти</a>
+        </p>
+    </section>
+
+    <section id="login">
+        <h2>Вход в систему</h2>
+        <form id="login-form" novalidate>
+            <label>Телефон: <input type="tel" name="phone" placeholder="+375..." required></label>
+            <label>Пароль: <input type="password" name="pass"></label>
+            <label>Роль:
+                <select name="role">
+                    <option>Клиент</option>
+                    <option>Администратор</option>
+                    <option>Руководитель</option>
+                </select>
+            </label>
+            <button type="submit">Войти</button>
+            <a href="#home">Отмена</a>
+        </form>
+    </section>
+
+    <section id="add">
+        <h2>Добавить бронь</h2>
+        <form id="add-form">
+            <label>Тип услуги: <select id="add-serviceType" name="serviceType"></select></label>
+            <label>Фотостудия: <select id="add-studio" name="studio"></select></label>
+            <label>Фотограф: <select id="add-photographer" name="photographer"></select></label>
+            <label>Дата и время сессии: <input type="datetime-local" name="sessionDate" required></label>
+            <label>Длительность, ч: <input type="number" name="durationHours" min="0.5" step="0.5" value="1"></label>
+            <label>Кол-во человек: <input type="number" name="peopleCount" min="1" value="1"></label>
+            <label>Вид фотосессии:
+                <select name="shootKind">
+                    <option>На паспорт</option>
+                    <option>Художественная</option>
+                    <option>Групповая</option>
+                    <option>Свадебная</option>
+                    <option>Не требуется</option>
+                </select>
+            </label>
+            <label>Тип локации:
+                <select name="locationType">
+                    <option>В помещении</option>
+                    <option>На улице</option>
+                </select>
+            </label>
+            <label>Аксессуары: <input type="text" name="accessories" placeholder="букет, шляпа, зонт..."></label>
+            <label>Костюм:
+                <select name="costume">
+                    <option>Без костюма</option>
+                    <option>Классический</option>
+                    <option>Свадебный</option>
+                    <option>Вечерний</option>
+                </select>
+            </label>
+            <label>Фотомонтаж / Коррекция:
+                <select name="montage">
+                    <option>Не нужен</option>
+                    <option>Замена фона</option>
+                    <option>Добавление элементов на фото</option>
+                    <option>Цветокоррекция одежды</option>
+                    <option>Коррекция причёски</option>
+                    <option>Сканирование и фотокоррекция</option>
+                </select>
+            </label>
+            <label>Телефон клиента: <input type="tel" name="clientPhone" placeholder="+375..."></label>
+            <label>Описание: <input type="text" name="description" placeholder="Краткое описание заказа"></label>
+            <label>Сумма, BYN: <input type="number" name="price" min="0" value="100"></label>
+            <button type="submit">Добавить</button>
+            <button type="reset">Очистить</button>
+        </form>
+    </section>
+
+    <section id="edit">
+        <h2>Редактировать бронь</h2>
+        <form id="edit-form">
+            <label>ID брони: <input type="text" name="id" readonly></label>
+            <p id="edit-info"></p>
+            <label>Статус:
+                <select name="status">
+                    <option>Ожидает оплаты</option>
+                    <option>Оплачено</option>
+                    <option>Отменено</option>
+                </select>
+            </label>
+            <button type="submit">Сохранить</button>
+            <a href="#search">Отмена</a>
+        </form>
+    </section>
+
+    <section id="search">
+        <h2>Поиск и список броней</h2>
+        <form id="filter-form">
+            <label>Клиент: <input type="search" name="author" placeholder="ФИО клиента"></label>
+            <label>Тип услуги:
+                <select id="filter-serviceType" name="serviceType">
+                    <option value="">Все услуги</option>
+                </select>
+            </label>
+            <label>Фотостудия:
+                <select id="filter-studio" name="studio">
+                    <option value="">Все студии</option>
+                </select>
+            </label>
+            <label>Статус оплаты:
+                <select name="status">
+                    <option value="">Все</option>
+                    <option value="Ожидает оплаты">Ожидает оплаты</option>
+                    <option value="Оплачено">Оплачено</option>
+                    <option value="Отменено">Отменено</option>
+                </select>
+            </label>
+            <button type="submit">Найти</button>
+            <button type="reset">Сбросить</button>
+        </form>
+
+        <h3>Список броней</h3>
+        <p><small>Показано объектов: <span id="items-count">0</span></small></p>
+
+        <ul id="booking-list"></ul>
+
+        <p id="pagination-controls">
+            <span id="pagination-info">Показано: 0</span>
+            <button type="button" id="load-more-btn">Загрузить ещё 10</button>
+        </p>
+    </section>
+
+    <section id="reports">
+        <h2>Аналитика для руководителя</h2>
+        <div id="analytics-container"></div>
+    </section>
+
+    <section id="admin">
+        <h2>Администратор: приём заказа по телефону</h2>
+        <p>Администратор может принять заказ по телефону и зарегистрировать бронь за клиента.</p>
+        <form id="admin-form">
+            <label>ФИО клиента: <input type="text" name="clientName" placeholder="Иванов Иван" required></label>
+            <label>Телефон: <input type="tel" name="clientPhone" placeholder="+375..." required></label>
+            <button type="submit">Зарегистрировать клиента</button>
+        </form>
+    </section>
+
+    <section id="error">
+        <h2>Ошибка</h2>
+        <p><b>Не удалось выполнить операцию.</b></p>
+        <p>Проверьте корректность введенных данных: время фотосессии должно быть не ранее чем через 1 час от текущего времени.</p>
+        <p><a href="#search">К списку броней</a> · <a href="#home">На главную</a></p>
+    </section>
+
+</main>
+
+<footer>
+    <hr>
+    <p>АИС «Фотостудия».</p>
+    <p>Минск, 2026 · <a href="#home">На главную</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
